@@ -1,0 +1,18 @@
+{
+  "name": "Raihan",
+  "title": "UI/UX Designer & Front-End Developer",
+  "tagline": "Lulusan Informatika yang merancang dan membangun antarmuka web yang rapi dan mudah dipakai.",
+  "location": "Tarakan, Kalimantan Utara",
+  "about": [
+    "Lulusan Informatika Universitas Muhammadiyah Malang dengan IPK 3,70.",
+    "TODO: tulis 1-2 kalimat tentang cara kerja dan minatmu."
+  ],
+  "skills": ["Next.js", "Tailwind CSS", "Laravel", "Figma", "TODO"],
+  "contact": {
+    "email": "raihanrr400@email.com",
+    "linkedin": "https://linkedin.com/in/raihanrr11",
+    "github": "https://github.com/raihanrr11",
+    "whatsapp": "https://wa.me/6282250372130"
+  },
+  "cv": "/cv-rehan.pdf"
+}
